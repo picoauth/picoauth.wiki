@@ -1,0 +1,4 @@
+PicoAuth uses `\League\Container\Container` as its dependency injection container. The container definition can be customized by the user of the plugin to allow broader options for customizations and an advanced configuration.
+
+## Obtaining a copy of the container definition
+The container definition is located in `PicoAuth/src/container.php`. Avoid editing the file at this location to allow for non-conflicting updates. Instead, copy the file to the `PicoAuth` configuration directory - `config/PicoAuth/container.php`. If the file is present in the configuration directory, PicoAuth will use it instead of the default definition.
