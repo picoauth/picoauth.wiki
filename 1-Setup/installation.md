@@ -5,7 +5,7 @@
 If your Pico CMS has been installed using composer (using `composer create-project picocms/pico-composer`), PicoAuth plugin can be easily installed by running the following command in the root of your Pico installation.
 
 ```
-composer install picoauth/picoauth
+composer require picoauth/picoauth
 ```
 
 ## Installation without composer
