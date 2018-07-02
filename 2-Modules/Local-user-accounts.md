@@ -50,9 +50,9 @@ accountEdit:
 ```
 
 # Allowing password reset via email
-If enabled, a user can request a password reset link to be sent to the email specified during a registration. This option is by default disabled. Enabling it requires [Write permissions](1-setup/write-permissions) to be configured.
+If enabled, a user can request a password reset link to be sent to the email specified during a registration. This option is by default disabled. Enabling it requires [[Write permissions|write-permissions]] to be configured.
 
-Mail sender must be configured for this function to work - see [Setting up mail](advanced-configuration).
+Mail sender must be configured for this function to work - see [[Setting up mail|advanced-configuration]].
 
 ```yaml
 passwordReset:
@@ -68,7 +68,7 @@ passwordReset:
 Fields `emailSubject` and `emailMessage` can contain Pico placeholders (like `%site_title%` or `%base_url%`). Additionally, `emailMessage` must contain a special `%url%` placeholder, which will be replaced with a full reset URL.
 
 # Password storage options
-The default password hashing algorithm can be specified using the `bcrypt` key. This algorithm is used every time the user record does not have an `encoder` parameter set and is also used for new accounts. This can be set to `argon2i` if using PHP 7.2 with Argon2i support. Other algorithms and all algorithm parameters (like bcrypt cost) can be set in the [Dependency container](4-Advanced/the-dependency-container).
+The default password hashing algorithm can be specified using the `bcrypt` key. This algorithm is used every time the user record does not have an `encoder` parameter set and is also used for new accounts. This can be set to `argon2i` if using PHP 7.2 with Argon2i support. Other algorithms and all algorithm parameters (like bcrypt cost) can be set in the [[Dependency container|the-dependency-container]].
 
 If the `passwordRehash` is enabled under the `login` section, a user's password is rehashed on login if it either doesn't use the preferred algorithm set in the global `encoder` settings, or if the parameters of the algorithm had changed since the current hash was created.
 
