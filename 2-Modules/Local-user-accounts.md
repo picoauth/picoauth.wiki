@@ -32,7 +32,7 @@ attributes:
 ```
 
 # Registration
-Registering new accounts is by default disabled. To enable it, set `enabled: true` under the `registration` section. Make sure that the path `config/PicoAuth` is writeable - the user files will be saved in `config/PicoAuth/users` directory. Read more about how to set up [Write permissions](1-setup/write-permissions).
+Registering new accounts is by default disabled. To enable it, set `enabled: true` under the `registration` section. Make sure that the path `config/PicoAuth` is writeable - the user files will be saved in `config/PicoAuth/users` directory. Read more about how to set up [[Write permissions|write-permissions]].
 
 ```yaml
 registration:
