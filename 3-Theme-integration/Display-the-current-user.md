@@ -47,4 +47,5 @@ It is good to display some parts only if they should be displayed - an example i
 ```
 
 # Other examples
-The complete example of PicoAuth integration into a template is `picoauth-template`.
+The complete example of PicoAuth integration into a template is available in [picoauth-theme](https://github.com/picoauth/picoauth-theme). You can install it using `composer require picoauth/picoauth-theme
+`.
