@@ -1,7 +1,7 @@
 If the password reset option is enabled, a way to handle outgoing mail should be configured. It is up to the user of the plugin what way is used is to send the mail.
 
 ## 1) Prepare the container.php for editing
-Mailer configuration requires changes in the plugin's dependency container. See the section about [Customizing the dependency container](4-Advanced/the-dependency-container).
+Mailer configuration requires changes in the plugin's dependency container. See the section about [[Customizing the dependency container|the-dependency-container]].
 
 ## 2) Providing Mailer implementation
 PicoAuth uses a very simple interface `PicoAuth\Mail\MailerInterface` to send out mail. Any class implementing this interface can be set in the container definition - locate the Mail setup in your `container.php`. Example of setting the mail implementation:
