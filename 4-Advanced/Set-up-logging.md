@@ -1,7 +1,7 @@
 Enabling logging in PicoAuth is recommended for monitoring any potential errors, intrusion attempts, interesting events and debugging information.
 
 ## 1) Prepare the container.php for editing
-Cache configuration requires changes in the plugin's dependency container. See the section about [Customizing the dependency container](4-Advanced/the-dependency-container).
+Cache configuration requires changes in the plugin's dependency container. See the section about [[Customizing the dependency container|the-dependency-container]].
 
 ## 2) Installing the logger implementation
 PicoAuth can use any logger implementation adhering to the `Psr\Log\LoggerInterface`. Select the implementation you want to use and require it using composer in your Pico installation.
