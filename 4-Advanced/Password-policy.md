@@ -1,7 +1,7 @@
 A password policy can be used to require certain complexity of user passwords.
 
 ## 1) Prepare the container.php for editing
-Password policy configuration requires changes in the plugin's dependency container. See the section about [Customizing the dependency container](4-Advanced/the-dependency-container).
+Password policy configuration requires changes in the plugin's dependency container. See the section about [[Customizing the dependency container|the-dependency-container]].
 
 ## 2) Setting up password policy constraints
 Open the `config/PicoAuth/container.php` and scroll down to the Password policy configuration section. This is the default configuration:
