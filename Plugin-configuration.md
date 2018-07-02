@@ -8,7 +8,7 @@ PicoAuth:
     authModules: [ LocalAuth, OAuth, PageACL, PageLock ]
 ```
 
-* **Rate limiting** - Key `rateLimit` (boolean value) can be used to enable/disable rate limiting in modules that utilize it. Read more in the [Rate limiting](rate-limiting) section. The default value is: `rateLimit: true`.
+* **Rate limiting** - Key `rateLimit` (boolean value) can be used to enable/disable rate limiting in modules that utilize it. Read more in the [[Rate limiting|rate-limiting]] section. The default value is: `rateLimit: true`.
 
 * **Debug mode** - Key `debug` (boolean value) can be used to enable/disable debug mode, which will display error details of critical errors in the module execution. This should not be enabled on a page that is publicly accessible, as it can lead to information disclosure about the Pico installation (e.g. full server path).
 
