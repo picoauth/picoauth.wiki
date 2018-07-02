@@ -7,7 +7,7 @@ Rate limiting can be enabled or disabled in the main configuration file of Pico 
 PicoAuth:
   rateLimit: true
 ```
-Enabling it requires [Write permissions](1-setup/write-permissions) to be configured.
+Enabling it requires [[Write permissions|write-permissions]] to be configured.
 
 ## Rate limiting parameters
 Rate limiting parameters can be configured in `config/PicoAuth/RateLimit.yml`. Actions can be usually limited by 2 limit types - limit per IP subnet and limit per the entity the action was performed on. This will be explained on the example of the login rate limit:
@@ -67,4 +67,4 @@ actions:
 ```
 
 ## Storage options
-By default, the data files for rate limiting are being saved as a php-serialized text files into `config/PicoAuth/data` directory. The performance may not be sufficient for thousands of records. However, it is possible to use SQLite 3 for this storage if `sqlite3` PHP module is available. To use this option, modify [the dependency container configuration](4-Advanced/the-dependency-container) and replace `RateLimitFileStorage` with `RateLimitSqliteStorage`.
+By default, the data files for rate limiting are being saved as a php-serialized text files into `config/PicoAuth/data` directory. The performance may not be sufficient for thousands of records. However, it is possible to use SQLite 3 for this storage if `sqlite3` PHP module is available. To use this option, modify [[the dependency container configuration|the-dependency-container]] and replace `RateLimitFileStorage` with `RateLimitSqliteStorage`.
