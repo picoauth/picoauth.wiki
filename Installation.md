@@ -28,8 +28,8 @@ The level security of security depends on a proper configuration. The following 
 * Website over HTTPS only
   * None of PicoAuth modules can provide sufficient security if the traffic is interceptable over a non-encrypted channel.
 * Correct session configuration
-  * Adjust session intervals in the [Plugin configuration](1-Setup/plugin-configuration) and refer also to the [Session parameters](4-Advanced/session-parameters) page.
+  * Adjust session intervals in the [[Plugin configuration|plugin-configuration]] and refer also to the [[Session parameters|4-Advanced/session-parameters]] page.
 * Enable rate limiting
-  * Provides brute-force prevention on login forms and other critical actions. Refer to the [Rate limiting](4-Advanced/rate-limiting) page.
+  * Provides brute-force prevention on login forms and other critical actions. Refer to the [[Rate limiting|rate-limiting]] page.
 * Enable logging
-  * Allows monitoring of interesting events and troubleshooting configuration errors. Refer to the [Set up logging](4-Advanced/set-up-logging) page.
+  * Allows monitoring of interesting events and troubleshooting configuration errors. Refer to the [[Set up logging|set-up-logging]] page.
