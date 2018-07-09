@@ -20,7 +20,7 @@ The `groups` attribute is optional, as every user is automatically a member of t
 
 ## Other user parameters that can be specified
 
-* `encoder` - Password hashing algorithm used to interpret the `pwhash` property. Default: `bcrypt`, also available: `argon2i`, `plain`, others can be added (see bellow).
+* `encoder` - Password hashing algorithm used to interpret the `pwhash` property. The default is `bcrypt`, also available: `argon2i`, `plain`, others can be added (see bellow).
 * `pwreset` - If set to `true`, the user will be requested to set a new password on the next login.
 * `email` - An email address that will be used to send password reset message to if password reset is enabled.
 * `displayName` - An alternative name for displaying, the theme template can prefer this version and use `id` as a fallback if not set
