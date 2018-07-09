@@ -20,7 +20,7 @@ The `groups` attribute is optional, as every user is automatically a member of t
 
 ## Other user parameters that can be specified
 
-* `encoder` - Password hashing algorithm used to interpret the `pwhash` property.
+* `encoder` - Password hashing algorithm used to interpret the `pwhash` property. Default: `bcrypt`, also available: `argon2i`, `plain`, others can be added (see bellow).
 * `pwreset` - If set to `true`, the user will be requested to set a new password on the next login.
 * `email` - An email address that will be used to send password reset message to if password reset is enabled.
 * `displayName` - An alternative name for displaying, the theme template can prefer this version and use `id` as a fallback if not set
@@ -68,7 +68,7 @@ passwordReset:
 Fields `emailSubject` and `emailMessage` can contain Pico placeholders (like `%site_title%` or `%base_url%`). Additionally, `emailMessage` must contain a special `%url%` placeholder, which will be replaced with a full reset URL.
 
 # Password storage options
-The default password hashing algorithm can be specified using the `bcrypt` key. This algorithm is used every time the user record does not have an `encoder` parameter set and is also used for new accounts. This can be set to `argon2i` if using PHP 7.2 with Argon2i support. Other algorithms and all algorithm parameters (like bcrypt cost) can be set in the [[Dependency container|the-dependency-container]].
+The default password hashing algorithm can be specified using the global `encoder` key. This algorithm is used every time the user record does not have an own `encoder` parameter set and is also used for new accounts. This can be set to `argon2i` if using PHP 7.2 with Argon2i support. Other algorithms and all algorithm parameters (like bcrypt cost) can be set in the [[Dependency container|the-dependency-container]].
 
 If the `passwordRehash` is enabled under the `login` section, a user's password is rehashed on login if it either doesn't use the preferred algorithm set in the global `encoder` settings, or if the parameters of the algorithm had changed since the current hash was created.
 
