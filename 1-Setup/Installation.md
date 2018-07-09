@@ -10,7 +10,7 @@ composer require picoauth/picoauth
 
 ## Installation without composer
 
-Installing PicoAuth plugin without composer is not recommended as it makes it difficult to receive updates. It can be used for example to try out the plugin if composer is not available. Such an installation can be done by extracting the plugin archive to the `plugins/` directory of your Pico CMS installation so the files of the plugin will be located under `plugins/PicoAuth/`.
+Installing PicoAuth plugin without composer is not recommended as it makes it difficult to receive updates. It can be used for example to try out the plugin if composer is not available. Such an installation can be done by extracting the plugin archive including the dependencies (get the release archive from the [Releases page](https://github.com/picoauth/picoauth/releases)) to the `plugins/` directory of your Pico CMS installation so the files of the plugin will be located under `plugins/PicoAuth/`.
 
 # 2) Plugin configuration
 After the plugin is present, navigate to PicoAuth installer on `https://www.YourPicoSite.com/?PicoAuth`. It will check your server configuration and walk you through a selection of components you want to include. After the plugin is configured, you can start using the selected modules - a guide for each of them is on separate pages:
